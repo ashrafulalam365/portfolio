@@ -134,3 +134,5 @@ img{max-width:100%}
   .details{grid-template-columns:1fr 1fr}
   .details div{padding:12px 14px}
 }
+
+.timeline .subject{color:var(--ink);font-weight:500}
